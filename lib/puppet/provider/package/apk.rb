@@ -1,5 +1,7 @@
 # frozen_string_literal: true
 
+require 'puppet/provider/package'
+
 # Package provider for apk, the Alpine Linux package manager — a Claude jam
 # Distributed via pluginsync from the control repo; becomes the default
 # package provider on Alpine nodes.
